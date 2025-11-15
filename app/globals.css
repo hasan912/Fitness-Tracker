@@ -1,0 +1,127 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated to fitness app colors - Light mode */
+  --background: 248 250 252;
+  --foreground: 15 23 42;
+  --card: 255 255 255;
+  --card-foreground: 15 23 42;
+  --popover: 255 255 255;
+  --popover-foreground: 15 23 42;
+  --primary: 37 99 235;
+  --primary-foreground: 248 250 252;
+  --secondary: 241 245 249;
+  --secondary-foreground: 15 23 42;
+  --muted: 241 245 249;
+  --muted-foreground: 100 116 139;
+  --accent: 16 185 129;
+  --accent-foreground: 15 23 42;
+  --destructive: 239 68 68;
+  --destructive-foreground: 248 250 252;
+  --border: 226 232 240;
+  --input: 226 232 240;
+  --ring: 37 99 235;
+  --chart-1: 37 99 235;
+  --chart-2: 16 185 129;
+  --chart-3: 251 146 60;
+  --chart-4: 139 92 246;
+  --chart-5: 236 72 153;
+  --radius: 0.75rem;
+  --sidebar: 248 250 252;
+  --sidebar-foreground: 15 23 42;
+  --sidebar-primary: 37 99 235;
+  --sidebar-primary-foreground: 248 250 252;
+  --sidebar-accent: 241 245 249;
+  --sidebar-accent-foreground: 15 23 42;
+  --sidebar-border: 226 232 240;
+  --sidebar-ring: 37 99 235;
+}
+
+.dark {
+  /* Updated to fitness app colors - Dark mode */
+  --background: 13 15 21;
+  --foreground: 226 232 240;
+  --card: 26 28 35;
+  --card-foreground: 226 232 240;
+  --popover: 26 28 35;
+  --popover-foreground: 226 232 240;
+  --primary: 59 130 246;
+  --primary-foreground: 226 232 240;
+  --secondary: 30 41 59;
+  --secondary-foreground: 226 232 240;
+  --muted: 30 41 59;
+  --muted-foreground: 148 163 184;
+  --accent: 34 197 94;
+  --accent-foreground: 226 232 240;
+  --destructive: 220 38 38;
+  --destructive-foreground: 226 232 240;
+  --border: 30 41 59;
+  --input: 30 41 59;
+  --ring: 59 130 246;
+  --chart-1: 59 130 246;
+  --chart-2: 34 197 94;
+  --chart-3: 251 146 60;
+  --chart-4: 167 139 250;
+  --chart-5: 244 114 182;
+  --sidebar: 26 28 35;
+  --sidebar-foreground: 226 232 240;
+  --sidebar-primary: 59 130 246;
+  --sidebar-primary-foreground: 226 232 240;
+  --sidebar-accent: 30 41 59;
+  --sidebar-accent-foreground: 226 232 240;
+  --sidebar-border: 30 41 59;
+  --sidebar-ring: 59 130 246;
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: oklch(from rgb(var(--background)) l c h);
+  --color-foreground: oklch(from rgb(var(--foreground)) l c h);
+  --color-card: oklch(from rgb(var(--card)) l c h);
+  --color-card-foreground: oklch(from rgb(var(--card-foreground)) l c h);
+  --color-popover: oklch(from rgb(var(--popover)) l c h);
+  --color-popover-foreground: oklch(from rgb(var(--popover-foreground)) l c h);
+  --color-primary: oklch(from rgb(var(--primary)) l c h);
+  --color-primary-foreground: oklch(from rgb(var(--primary-foreground)) l c h);
+  --color-secondary: oklch(from rgb(var(--secondary)) l c h);
+  --color-secondary-foreground: oklch(from rgb(var(--secondary-foreground)) l c h);
+  --color-muted: oklch(from rgb(var(--muted)) l c h);
+  --color-muted-foreground: oklch(from rgb(var(--muted-foreground)) l c h);
+  --color-accent: oklch(from rgb(var(--accent)) l c h);
+  --color-accent-foreground: oklch(from rgb(var(--accent-foreground)) l c h);
+  --color-destructive: oklch(from rgb(var(--destructive)) l c h);
+  --color-destructive-foreground: oklch(from rgb(var(--destructive-foreground)) l c h);
+  --color-border: oklch(from rgb(var(--border)) l c h);
+  --color-input: oklch(from rgb(var(--input)) l c h);
+  --color-ring: oklch(from rgb(var(--ring)) l c h);
+  --color-chart-1: oklch(from rgb(var(--chart-1)) l c h);
+  --color-chart-2: oklch(from rgb(var(--chart-2)) l c h);
+  --color-chart-3: oklch(from rgb(var(--chart-3)) l c h);
+  --color-chart-4: oklch(from rgb(var(--chart-4)) l c h);
+  --color-chart-5: oklch(from rgb(var(--chart-5)) l c h);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: oklch(from rgb(var(--sidebar)) l c h);
+  --color-sidebar-foreground: oklch(from rgb(var(--sidebar-foreground)) l c h);
+  --color-sidebar-primary: oklch(from rgb(var(--sidebar-primary)) l c h);
+  --color-sidebar-primary-foreground: oklch(from rgb(var(--sidebar-primary-foreground)) l c h);
+  --color-sidebar-accent: oklch(from rgb(var(--sidebar-accent)) l c h);
+  --color-sidebar-accent-foreground: oklch(from rgb(var(--sidebar-accent-foreground)) l c h);
+  --color-sidebar-border: oklch(from rgb(var(--sidebar-border)) l c h);
+  --color-sidebar-ring: oklch(from rgb(var(--sidebar-ring)) l c h);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
